@@ -1,0 +1,23 @@
+name: BlessingsSMP
+version: 1.0-SNAPSHOT
+main: me.alexei.blessings.BlessingsPlugin
+api-version: "1.21"
+description: Blessings system for SMP server
+
+commands:
+  blessings:
+    description: Opens the blessings GUI or manage blessings
+    usage: /blessings [give <player> <blessing>]
+    permission: blessings.use
+  blessing:
+    description: Alias for /blessings
+    usage: /blessing [give <player> <blessing>]
+    permission: blessings.use
+
+permissions:
+  blessings.use:
+    description: Allows using /blessings
+    default: true
+  blessings.admin:
+    description: Allows admin blessing commands
+    default: op

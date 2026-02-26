@@ -1,0 +1,11 @@
+# BlessingsSMP Configuration
+# Player blessing data is stored in blessings_data.yml
+
+# Dragon Covenant Item Settings
+dragon-covenant:
+  custom-model-data: 1001
+  lore:
+    - "&7A legendary blessing forged"
+    - "&7from the Dragon's Egg."
+    - ""
+    - "&6Right-click to open ability menu"
